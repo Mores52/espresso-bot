@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Env / secrets
+.env
+service_account.json
+
+# VSCode
+.vscode/
